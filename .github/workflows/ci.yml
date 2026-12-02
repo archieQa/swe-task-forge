@@ -50,7 +50,7 @@ jobs:
           cache: false  # no go.sum here: Go is only needed for the language tests
       - run: uv sync --frozen
       - run: uv run pytest --cov-report=xml
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: matrix.os == 'ubuntu-latest' && matrix.python == '3.13'
         with:
           name: coverage
