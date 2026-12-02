@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+runs/
+data/cache/
+findings/raw/
+.DS_Store
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+# Stage files hold source code of the mined repositories: only summary.json is published.
+data/**/*.jsonl
