@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-02T11:59:52+00:00",
+  "repos": [
+    "pulse-engine"
+  ],
+  "languages": {
+    "go": 8
+  },
+  "funnel": {
+    "mined": 15,
+    "built": 10,
+    "validated": 8
+  },
+  "dropped": {
+    "statement leaks the fix": 5,
+    "no FAIL_TO_PASS test": 2
+  },
+  "grader_strength": {
+    "tasks_with_mutants": 8,
+    "mean": 0.771,
+    "fully_strict": 4
+  },
+  "agents": {
+    "gold": {
+      "attempted": 8,
+      "resolved": 8,
+      "resolve_rate": 1.0,
+      "failures": 0,
+      "blame": {
+        "agent": 0,
+        "environment": 0,
+        "grader": 0
+      },
+      "labels": {
+        "resolved": 8
+      },
+      "needs_review": 0
+    },
+    "noop": {
+      "attempted": 8,
+      "resolved": 0,
+      "resolve_rate": 0.0,
+      "failures": 8,
+      "blame": {
+        "agent": 8,
+        "environment": 0,
+        "grader": 0
+      },
+      "labels": {
+        "no-patch": 8
+      },
+      "needs_review": 0
+    }
+  },
+  "tasks": [
+    {
+      "instance_id": "pulse-engine__cb5d8e28c5",
+      "fail_to_pass": 1,
+      "pass_to_pass": 244,
+      "mutants_total": 2,
+      "mutants_killed": 1
+    },
+    {
+      "instance_id": "pulse-engine__f4d4c9b98c",
+      "fail_to_pass": 3,
+      "pass_to_pass": 241,
+      "mutants_total": 3,
+      "mutants_killed": 3
+    },
+    {
+      "instance_id": "pulse-engine__a072d1bb55",
+      "fail_to_pass": 2,
+      "pass_to_pass": 240,
+      "mutants_total": 2,
+      "mutants_killed": 2
+    },
+    {
+      "instance_id": "pulse-engine__687601be00",
+      "fail_to_pass": 1,
+      "pass_to_pass": 240,
+      "mutants_total": 3,
+      "mutants_killed": 1
+    },
+    {
+      "instance_id": "pulse-engine__082af0f3cc",
+      "fail_to_pass": 2,
+      "pass_to_pass": 238,
+      "mutants_total": 3,
+      "mutants_killed": 3
+    },
+    {
+      "instance_id": "pulse-engine__a8f07e2542",
+      "fail_to_pass": 1,
+      "pass_to_pass": 239,
+      "mutants_total": 3,
+      "mutants_killed": 3
+    },
+    {
+      "instance_id": "pulse-engine__7d9bfdb309",
+      "fail_to_pass": 2,
+      "pass_to_pass": 234,
+      "mutants_total": 3,
+      "mutants_killed": 2
+    },
+    {
+      "instance_id": "pulse-engine__f9679883ee",
+      "fail_to_pass": 5,
+      "pass_to_pass": 68,
+      "mutants_total": 3,
+      "mutants_killed": 2
+    }
+  ]
+}
